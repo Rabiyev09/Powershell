@@ -1,0 +1,33 @@
+.Skills {
+    color: orangered; /* цвет текста */
+    font-size: 18px; /* размер текста */
+    list-style-type: decimal; /* тип нумерации */
+    padding-left: 40px; /* отступ слева для нумерации */    
+}
+
+.Skills li::marker {
+    color: black; /* цвет номеров */
+}
+
+.rg {
+    color: blue;
+    font-size: 24px;
+}
+
+html, body {
+    min-height: 2000px; /* увеличивает длину страницы */
+}
+
+
+.strong {
+    font-weight: bold;
+    color: rgb(41, 130, 41); /* делает текст жирным */
+}
+
+
+.image-row {
+    display: flex;       /* ставит картинки в ряд */
+    gap: 20px;           /* расстояние между ними */
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
